@@ -1,4 +1,4 @@
-const birthDate = new Date("2026-12-03T00:00:00");
+const birthDate = new Date("2013-12-03T00:00:00");
 
 function updateTime(){
   const now = new Date();
